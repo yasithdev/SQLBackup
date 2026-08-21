@@ -1,3 +1,5 @@
+
+
 # SQLBackup - SQL Backup/Restore Toolkit for .NET
 
 ## What is SQLBackup?
@@ -55,7 +57,7 @@ You can create encrypted backups similar to the given example. You only need to 
 ```C#
 var backupProvider = new SqlBackup(command);
 ```
-with the class `EncryptedSqlBackup`, and pass an `encryption key` (string) to encrypt/decrypt the stream content
+with the class `EncryptedSqlBackup`, and pass a 16-byte `byte[]` encryption key to encrypt/decrypt the stream content
 ```C#
 var backupProvider = new EncryptedSqlBackup(command, encryptionKey);
 ```
